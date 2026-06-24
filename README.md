@@ -18,16 +18,6 @@ across major economies using data from the Our World in Data CO₂ dataset.
 - Pandas
 - Matplotlib
 
-## Results
-
-### Fuel Breakdown
-![Fuel Breakdown](images/fuel_breakdown.png)
-
-### Total Emissions
-![Total Emissions](images/total_emissions.png)
-
-### Carbon Intensity
-![Carbon Intensity](images/carbon_intensity.png)
 
 ## Key Findings
 
